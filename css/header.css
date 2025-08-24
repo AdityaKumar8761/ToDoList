@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("../images/backgorung.avif");
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;  
+    background-attachment: fixed;   
+    font-family: Arial, sans-serif;
+    color: white; 
+    height: 100%;
+    position: relative;
+    height: 1200px;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);         
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 20px 40px;
+    margin: 20px;
+    margin-top: 100px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+header{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 1px;
+    
+
+    background-color: white;
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(235, 235, 235);
+
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+
+    background: rgba(255, 255, 255, 0.2); 
+}
+
+
+
+.middle{
+    display: flex;
+    flex-direction: row;
+}
+
+.a{
+    text-decoration: none;
+    color: rgb(230, 89, 46);
+    font-size: 20px;
+    padding-left: 30px;
+    padding-right:30px ;
+    margin: 3px;
+    margin-top: 10px;
+    padding-top: 5px ;
+    padding-bottom: 5px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.a:hover{
+    background-color: rgba(173, 98, 98, 0.3);
+
+}
+
+.SignUp{
+    font-size: 15px;
+    padding: 5px 10px 5px 10px ;
+    border: none;
+    background-color: rgba(255, 61, 61, 0.3);
+    margin: 5px 5px 5px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}.SignUp:hover{
+    opacity: 0.5;
+}
+
+
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: center;
+    background-color: white;
+    color: black;
+    justify-content: center;
+    padding: 50px;
+
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+
+    background-color: rgba(40, 85, 71, 0.5)
+    
+}
+.madeby{
+    padding-left: 50px;
+    padding-right:50px ;
+    border-radius: 5px;
+}
+.usefor{
+    padding-left: 50px;
+    padding-right:50px ;
+}
+
+
+
+/* image section */
+.logo{
+    height: 40px;
+}
+
+
+
+
+
+
+
+
+
+.glass2 {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);         
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 250px 40px;
+    margin: 20px;
+    margin-top: 100px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.get{
+    border-radius: 20px;
+    background-color:rgba(255, 36, 36, 0.3);
+    height: 80px;
+    width: 200px;
+    border: none;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}.get:hover{
+    background-color: brown;
+}

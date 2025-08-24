@@ -1,0 +1,70 @@
+
+.todoname{
+    border: none;
+    height: 30px;
+    color: brown;
+    border-radius: 5px;
+}
+
+.Addbutton{
+    border: none;
+    height: 30px;
+    background-color: rgb(7, 219, 7);
+    padding-left:10px ;
+    padding-right: 10px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}.Addbutton:hover{
+    opacity: 0.5;
+}.Addbutton:active{
+    background-color: green;
+}
+
+
+
+            /* <p class="addsection">
+                <div class="d">
+                    <P class="p">${name}</p>
+                    <p class="p">${dueDate}</p> 
+                    <button class="b" >
+                        Delete
+                    </button> 
+                    </div>                
+            </p> */
+
+.addsection{
+    display: flex;
+}
+
+.p{
+    display:inline-block;
+    width: 140px;
+    font-size: 20px;
+}
+
+
+        .b{
+            background-color: rgb(175, 40, 40);
+            color: white;
+            padding: 5px 20px 5px 20px;
+            border: none;
+            border-radius: 4px;
+            transition: opacity 0.2s;
+        }
+        .b:hover{
+            opacity: 0.7;
+        }
+
+        .done{
+            background-color: rgb(40, 175, 92);
+            color: white;
+            padding: 5px 20px 5px 20px;
+            border: none;
+            border-radius: 4px;
+            transition: opacity 0.2s;
+        }
+        .done:hover{
+            opacity: 0.7;
+        }.done:active{
+            opacity: 0.4;
+        }
